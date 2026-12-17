@@ -1,0 +1,11 @@
+,n_validos,min,mediana,max
+precio_final,197.0,0.0,15.99,79.99
+precio_original,197.0,0.0,28.99,99.99
+descuento_pct,197.0,0.0,0.0,90.0
+porcentaje_positivas,192.0,37.0,91.0,100.0
+num_resenas,192.0,19.0,2852.0,356826.0
+metacritic,64.0,61.0,85.0,96.0
+num_idiomas,197.0,2.0,14.0,31.0
+ram_min_gb,189.0,0.5,8.0,16.0
+disco_min_gb,174.0,0.15,25.0,180.0
+posicion_ventas,197.0,1.0,99.0,200.0

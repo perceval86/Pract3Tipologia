@@ -1,0 +1,383 @@
+{
+  "original": {
+    "filas": 200,
+    "columnas": 30
+  },
+  "tipos_original": {
+    "str": 13,
+    "float64": 8,
+    "bool": 7,
+    "int64": 2
+  },
+  "tipo_registro": {
+    "juego": 197,
+    "paquete": 3
+  },
+  "seleccion": {
+    "paquetes_eliminados": 3,
+    "duplicados_appid": 0,
+    "filas_tras_seleccion": 197,
+    "columnas_constantes": [
+      "tipo",
+      "windows",
+      "fecha_extraccion"
+    ]
+  },
+  "resumen_numericas": [
+    {
+      "variable": "precio_final",
+      "n_validos": 197.0,
+      "min": 0.0,
+      "mediana": 15.99,
+      "max": 79.99
+    },
+    {
+      "variable": "precio_original",
+      "n_validos": 197.0,
+      "min": 0.0,
+      "mediana": 28.99,
+      "max": 99.99
+    },
+    {
+      "variable": "descuento_pct",
+      "n_validos": 197.0,
+      "min": 0.0,
+      "mediana": 0.0,
+      "max": 90.0
+    },
+    {
+      "variable": "porcentaje_positivas",
+      "n_validos": 192.0,
+      "min": 37.0,
+      "mediana": 91.0,
+      "max": 100.0
+    },
+    {
+      "variable": "num_resenas",
+      "n_validos": 192.0,
+      "min": 19.0,
+      "mediana": 2852.0,
+      "max": 356826.0
+    },
+    {
+      "variable": "metacritic",
+      "n_validos": 64.0,
+      "min": 61.0,
+      "mediana": 85.0,
+      "max": 96.0
+    },
+    {
+      "variable": "num_idiomas",
+      "n_validos": 197.0,
+      "min": 2.0,
+      "mediana": 14.0,
+      "max": 31.0
+    },
+    {
+      "variable": "ram_min_gb",
+      "n_validos": 189.0,
+      "min": 0.5,
+      "mediana": 8.0,
+      "max": 16.0
+    },
+    {
+      "variable": "disco_min_gb",
+      "n_validos": 174.0,
+      "min": 0.15,
+      "mediana": 25.0,
+      "max": 180.0
+    },
+    {
+      "variable": "posicion_ventas",
+      "n_validos": 197.0,
+      "min": 1.0,
+      "mediana": 99.0,
+      "max": 200.0
+    }
+  ],
+  "nulos_antes": {
+    "metacritic": 133,
+    "franquicia": 117,
+    "disco_min_gb": 23,
+    "ram_min_gb": 8,
+    "num_resenas": 5,
+    "valoracion": 5,
+    "porcentaje_positivas": 5
+  },
+  "ceros": {
+    "precio_final": 30,
+    "descuento_pct": 106,
+    "ram_min_gb": 0,
+    "disco_min_gb": 0,
+    "num_resenas": 0,
+    "num_idiomas": 0,
+    "precio0_coincide_con_gratuito": 193
+  },
+  "coherencia": {
+    "precio_final_mayor_que_original": 0,
+    "porcentaje_fuera_0_100": 0
+  },
+  "correcciones_gratuito": {
+    "f2p_con_precio": [
+      "Counter-Strike 2",
+      "Tom Clancy's Rainbow Six Siege",
+      "THE FINALS"
+    ],
+    "precio0_no_gratuito": [
+      "Call of Duty®"
+    ]
+  },
+  "fechas_no_parseadas": 0,
+  "nulos_tras_seleccion": {
+    "porcentaje_positivas": 5,
+    "num_resenas": 5,
+    "valoracion": 5,
+    "metacritic": 133,
+    "ram_min_gb": 8,
+    "disco_min_gb": 23,
+    "num_idiomas": 0,
+    "generos": 0,
+    "desarrollador": 0,
+    "fecha": 0
+  },
+  "sin_resenas": {
+    "n": 5,
+    "titulos": [
+      "Phantom Blade Zero",
+      "Veterans: Napoleonic Wars",
+      "Airport Contraband",
+      "Warhammer 40,000: Dawn of War IV",
+      "A Place for Every Potion"
+    ]
+  },
+  "metacritic_pct_nulos": 67.5,
+  "imputacion": {
+    "ram_imputados": 8,
+    "disco_imputados": 23,
+    "media_disco_antes": 39.54,
+    "media_disco_despues": 40.0,
+    "mediana_ram_antes": 8.0,
+    "mediana_ram_despues": 8.0
+  },
+  "tipos_final": {
+    "int64": 21,
+    "str": 9,
+    "float64": 7,
+    "category": 1,
+    "datetime64[us]": 1,
+    "int32": 1
+  },
+  "outliers": {
+    "precio_final": {
+      "iqr_n": 2,
+      "z3_n": 0,
+      "max": 79.99,
+      "mediana": 14.99
+    },
+    "num_resenas": {
+      "iqr_n": 22,
+      "z3_n": 2,
+      "max": 356826.0,
+      "mediana": 2852.0
+    },
+    "disco_min_gb": {
+      "iqr_n": 5,
+      "z3_n": 3,
+      "max": 180.0,
+      "mediana": 25.0
+    },
+    "ram_min_gb": {
+      "iqr_n": 0,
+      "z3_n": 0,
+      "max": 16.0,
+      "mediana": 8.0
+    },
+    "num_idiomas": {
+      "iqr_n": 18,
+      "z3_n": 1,
+      "max": 31.0,
+      "mediana": 14.0
+    },
+    "porcentaje_positivas": {
+      "iqr_n": 11,
+      "z3_n": 1,
+      "max": 100.0,
+      "mediana": 91.0
+    }
+  },
+  "transformacion": {
+    "skew_resenas_antes": 9.58,
+    "skew_log_resenas": -0.06
+  },
+  "nulos_despues": {},
+  "n_analisis": 192,
+  "descriptivos_objetivo": {
+    "count": 192.0,
+    "mean": 86.7,
+    "std": 12.4,
+    "min": 37.0,
+    "25%": 82.0,
+    "50%": 91.0,
+    "75%": 96.0,
+    "max": 100.0
+  },
+  "valoracion_conteo": {
+    "Mayormente negativas": 1,
+    "Variadas": 19,
+    "Mayormente positivas": 22,
+    "Positivas": 2,
+    "Muy positivas": 91,
+    "Extremadamente positivas": 57
+  },
+  "corr_objetivo": {
+    "precio_final": 0.06,
+    "descuento_pct": 0.26,
+    "log_resenas": 0.16,
+    "num_idiomas": 0.07,
+    "ram_min_gb": -0.18,
+    "disco_min_gb": -0.26,
+    "antiguedad_anios": 0.19,
+    "n_generos": -0.12,
+    "posicion_ventas": 0.07
+  },
+  "contraste": {
+    "n_gratuitos": 33,
+    "n_pago": 159,
+    "media_gratuitos": 76.88,
+    "media_pago": 88.74,
+    "mediana_gratuitos": 79.0,
+    "mediana_pago": 93.0,
+    "shapiro_gratuitos_p": 0.29587445052143824,
+    "shapiro_pago_p": 1.875022726811789e-14,
+    "levene_p": 0.576012298260319,
+    "fligner_p": 0.22657696171205743,
+    "mannwhitney_U": 962.0,
+    "mannwhitney_p": 1.0156912906174761e-08,
+    "welch_t": -5.49341479765799,
+    "welch_p": 1.5121785899634983e-06,
+    "efecto_rango_biserial": 0.633,
+    "spearman_precio_rho": -0.308,
+    "spearman_precio_p": 7.745661160716896e-05
+  },
+  "supervisado": {
+    "umbral_mediana": 91.0,
+    "prop_positivos": 0.526,
+    "train": 128,
+    "test": 64,
+    "modelos": {
+      "Regresión logística": {
+        "cv10_acc": 0.727,
+        "cv10_acc_sd": 0.114,
+        "cv10_auc": 0.775,
+        "test_acc": 0.719,
+        "sensibilidad": 0.618,
+        "especificidad": 0.833,
+        "precision": 0.808,
+        "test_auc": 0.816,
+        "matriz": {
+          "VN": 25,
+          "FP": 5,
+          "FN": 13,
+          "VP": 21
+        }
+      },
+      "Random forest": {
+        "cv10_acc": 0.733,
+        "cv10_acc_sd": 0.102,
+        "cv10_auc": 0.823,
+        "test_acc": 0.766,
+        "sensibilidad": 0.676,
+        "especificidad": 0.867,
+        "precision": 0.852,
+        "test_auc": 0.859,
+        "matriz": {
+          "VN": 26,
+          "FP": 4,
+          "FN": 11,
+          "VP": 23
+        }
+      }
+    },
+    "importancias_top8": {
+      "disco_min_gb": 0.119,
+      "precio_final": 0.099,
+      "antiguedad_anios": 0.089,
+      "posicion_ventas": 0.086,
+      "log_resenas": 0.084,
+      "tiene_metacritic": 0.06,
+      "gen_indie": 0.058,
+      "gratuito": 0.058
+    },
+    "coef_lr_extremos": {
+      "gratuito": -0.59,
+      "usa_ia": -0.55,
+      "gen_simuladores": -0.47,
+      "tiene_metacritic": 0.41,
+      "gen_aventura": 0.5,
+      "gen_indie": 0.89
+    }
+  },
+  "no_supervisado": {
+    "silhouette": {
+      "2": 0.22,
+      "3": 0.219,
+      "4": 0.215,
+      "5": 0.217,
+      "6": 0.21,
+      "7": 0.216
+    },
+    "k": 3,
+    "silhouette_k": 0.219,
+    "perfil": [
+      {
+        "cluster": 1,
+        "precio_final": 14.97,
+        "log_resenas": 6.95,
+        "porcentaje_positivas": 87.6,
+        "num_idiomas": 12.87,
+        "ram_min_gb": 8.1,
+        "disco_min_gb": 17.78,
+        "antiguedad_anios": 1.38,
+        "gratuito": 0.13,
+        "n": 83
+      },
+      {
+        "cluster": 2,
+        "precio_final": 11.24,
+        "log_resenas": 9.32,
+        "porcentaje_positivas": 89.9,
+        "num_idiomas": 16.62,
+        "ram_min_gb": 5.71,
+        "disco_min_gb": 33.02,
+        "antiguedad_anios": 8.82,
+        "gratuito": 0.3,
+        "n": 61
+      },
+      {
+        "cluster": 3,
+        "precio_final": 44.51,
+        "log_resenas": 7.98,
+        "porcentaje_positivas": 81.06,
+        "num_idiomas": 14.29,
+        "ram_min_gb": 12.71,
+        "disco_min_gb": 88.32,
+        "antiguedad_anios": 1.65,
+        "gratuito": 0.08,
+        "n": 48
+      }
+    ],
+    "gratuito_por_cluster": {
+      "1": 11,
+      "2": 18,
+      "3": 4
+    },
+    "pca_var": [
+      0.317,
+      0.222
+    ]
+  },
+  "final": {
+    "filas": 197,
+    "columnas": 43
+  }
+}
